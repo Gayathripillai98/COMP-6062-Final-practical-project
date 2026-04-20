@@ -1,0 +1,47 @@
+body{
+    background-color: #748DAE;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #fff;
+}
+.secondaryHeading
+{
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 14px;
+
+}
+.box{
+    background: #BFA28C;
+    border: 1px solid #ef6604;
+    border-radius: 18px;
+    padding: 24px 20px;
+    text-align: center;
+}
+input{
+    width: 100%;
+    max-width: 300px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #94c554;
+    border-radius: 12px;
+    color: #333;
+    background: #fff;
+}
+button{
+    padding: 11px 22px;
+    border: 1.5px solid #c8627b;
+    background: #7e2a49;
+    color: #fff;
+    border-radius: 12px;
+
+    cursor: pointer;
+}
+@media (max-width:765px)
+{
+body{
+    background-color: #7d9b52;
+    color: #000;
+    font-family: "calibri, Arial, Times new roman";
+}
+}
